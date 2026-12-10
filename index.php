@@ -1,25 +1,13 @@
 <?php
 
-$obiettivo=400
-$stipendio=1500;
-$costi=1000;
-$risparmiomese="";
+$obiettivo=340000;
+$soldiavanzati=0;
+$soldimancanti=0;
+$spese=0;
+$stipendio=0;
 
-
-$risparmi6mesi=[
-    $risparmimese=[]
-]
-
-for (i=0;count=6;i++){
-    for (j=0;count.$risparmimese;j++){
-        $risparmiomese=$stipendio-$costi;
-        $risparmiomese.append($risparmi6mesi)
-    }
-    if($risparmiomese<$obiettivo){
-        echo "non hai raggiunto l'obiettivo"
-    }else{
-        echo "hai raggiunto l'obiettivo"
-    }
+for($i=0;$i<=6;$i++){
+    $soldiavanzati=$stipendio-$spese;
+    $soldimancanti=$obiettivo-$soldiavanzati;
 }
-
-
+echo "i soldi avanati sono " . $soldiavanzati . ", " . "ti mancano" . $soldimancanti . "per raggiungere il tuo obiettivo";
